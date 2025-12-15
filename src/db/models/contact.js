@@ -21,6 +21,11 @@ const ContactSchema = new Schema(
       type: String,
       enum: ['work', 'home', 'personal'],
     },
+    userId: {
+      type: Schema.Types.ObjectId,
+      ref: 'user',
+      required: true,
+    }
   },
   { timestamps: true },
 );

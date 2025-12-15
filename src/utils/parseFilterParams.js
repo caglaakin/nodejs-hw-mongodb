@@ -10,7 +10,7 @@ export const parseFilterParams = (query) => {
     const { isFavourite, contactType } = query;
 
     const parsedContactType = parseContactType(contactType);
-    const parsedIsFavourite = isFavourite === 'true' ? true : isFavourite === 'false' ? false : false;
+    const parsedIsFavourite = isFavourite === 'true' ? true : isFavourite === 'false' ? false : undefined;
 
     return {
         isFavourite: parsedIsFavourite,
